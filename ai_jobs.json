@@ -1,5 +1,20 @@
 [
     {
+        "id": "31807976",
+        "title": "Senior AI-ingenjör – prototyper och genomförbarhet",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Bygg avgränsade AI-prototyper för fordon och digitala funktioner. Definiera mätbara mål och experiment, jämför prototyper med befintliga lösningar och omsätt resultaten i tekniska rekommendationer.\nRoller och kompetens\n\nRelevant högskoleexamen och flerårig praktisk erfarenhet av AI eller maskininlärning i fordonssystem eller jämförbar teknikmiljö. Stark Pythonkompetens med PyTorch eller TensorFlow. Erfarenhet av experimentdesign, prototypverifiering i en resursbegränsad miljö och minst ett relevant fordonsområde. Simulering, molnplattformar och MLOps är meriterande.\nUppdragets period och omfattning\n\n2026-12-14 – 2027-06-30. Heltid med bas i Göteborg. Resor ingår.\nAnsök senast 2026-12-08.",
+        "url": "https://recruit.agile.nu/apply/jp-4114c23d0d94e45d?source=platsbanken",
+        "published": "2026-12-02T20:17:48",
+        "deadline": "2026-12-08T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": false,
+        "source": "JobTech",
+        "category": "AI",
+        "relevance_score": 80
+    },
+    {
         "id": "31771666",
         "title": "Senior Credit & Risk Analyst",
         "employer": "Volvo Business Services Aktiebolag",
