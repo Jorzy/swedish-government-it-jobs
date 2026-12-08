@@ -210,6 +210,21 @@
         "relevance_score": 100
     },
     {
+        "id": "31824785",
+        "title": "Privacy Operations Specialist",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Vi söker en Privacy Operations Specialist som säkerställer strukturerad och rättssäker hantering av dataskyddsärenden och registrerades rättigheter.\nVill du arbeta med dataskydd i en operativ roll där struktur, kvalitet och rättssäker hantering står i centrum? Du blir en viktig del av en privacyfunktion hos en stor internationell aktör och bidrar till en konsekvent hantering av integritetsrelaterade ärenden.\nOm rollen\nHantera operativa dataskyddsärenden och förfrågningar om registrerades rättigheter.\nSäkerställa att ärenden behandlas korrekt, transparent och väl dokumenterat.\nStödja privacyverksamheten med processdisciplin och hög dokumentationskvalitet.\n\nDet här kommer du göra\nTa emot, validera och koordinera inkommande privacyärenden.\nFölja upp ärenden med relevanta interna parter.\nDokumentera, kvalitetssäkra och avsluta ärenden enligt etablerade processer.\nBidra till förbättring av arbetssätt och processer inom dataskyddsområdet.\n\nVi söker dig som har\n3–5 års relevant arbetslivserfarenhet.\nGrundläggande kunskap om GDPR och registrerades rättigheter.\nFörmåga att arbeta självständigt med löpande avstämning och vägledning.\nErfarenhet av strukturerad ärendehantering och dokumentation.\nIntresse för kontinuerliga förbättringar och processutveckling.\n\nTeknik & Verktyg\nGDPR\nDSAR\nÄrendehantering\nProcessdokumentation\n\nPraktisk information\nOrt: Göteborg\nArbetssätt: Ej specificerat\nSpråk: Ej specificerat",
+        "url": "https://recruit.agile.nu/apply/jp-7ced33f1567942fa?source=platsbanken",
+        "published": "2026-12-07T17:41:13",
+        "deadline": "2027-01-06T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": false,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 80
+    },
+    {
         "id": "31818529",
         "title": "Model Geometry Engineer",
         "employer": "Agile Resources AB",
@@ -307,21 +322,6 @@
         "description": "Vi söker en senior Android-utvecklare som vill modernisera och vidareutveckla publika digitala tjänster med höga krav på stabilitet, säkerhet och användarupplevelse.\nFörvalta och modernisera en befintlig Androidapp för parkering. Du arbetar från lösning och implementation till test, publicering och produktionsuppföljning.\nRoller och kompetens\n\nMinst åtta års dokumenterad native Androidutveckling, varav fyra med Kotlin. Minst tre års Java för Android och minst två års praktisk RxJava-erfarenhet i produktion. Du ska ha förvaltat och moderniserat en kodbas med både Java och Kotlin.\nUppdragets period och omfattning\n\n2027-01-01 – 2027-12-31. Heltid på plats i Göteborg.\nAnsök senast 2026-12-03.",
         "url": "https://recruit.agile.nu/apply/jp-7d3a7962efacafd7?source=platsbanken",
         "published": "2026-11-30T10:57:40",
-        "deadline": "2026-12-30T23:59:59",
-        "is_consultant": false,
-        "is_meaningful": false,
-        "source": "JobTech",
-        "category": "IT",
-        "relevance_score": 100
-    },
-    {
-        "id": "31792875",
-        "title": "Embeddedutvecklare – FPGA och firmware",
-        "employer": "Agile Resources AB",
-        "location": "Göteborg",
-        "description": "Vi söker en Embedded FW/SW Developer som vill utveckla högpresterande firmware och mjukvara för avancerade elektroniska system.\nUtveckla och verifiera inbyggd mjukvara och firmware i en miljö med höga krav på kvalitet och tillförlitlighet. Du samarbetar med system- och utvecklingsteam från kravarbete till integration och test.\nRoller och kompetens\n\nDu har relevant högskoleutbildning, praktisk erfarenhet av FPGA-utveckling i VHDL, C++ eller motsvarande samt vana att arbeta med komplexa system. Erfarenhet av realtidssystem, versionshantering och CI/CD är meriterande. Uppdraget kan omfattas av säkerhetsprövning och krav på svenskt medborgarskap.\nUppdragets period och omfattning\n\nHeltid i Göteborg. Uppdraget beräknas pågå cirka sex månader. Säkerhetsprövning kan krävas.\nAnsök senast 2026-12-04.",
-        "url": "https://recruit.agile.nu/apply/jp-c00251d8d8680e15?source=platsbanken",
-        "published": "2026-11-30T10:56:47",
         "deadline": "2026-12-30T23:59:59",
         "is_consultant": false,
         "is_meaningful": false,
