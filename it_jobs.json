@@ -1,5 +1,50 @@
 [
     {
+        "id": "31880417",
+        "title": "Systemspecialist för DLS med C# och meddelandeköer på heltid",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du utvecklar funktioner och integrationer i ett driftledningssystem inom energisektorn. Du bidrar till att färdigställa och driftsätta en moderniserad plattform, testar uppdateringar och delar kunskap med förvaltningsteamet.\nRoller och kompetens\n\nDu har minst tre års praktisk erfarenhet av mikrotjänstbaserade system och minst tre år med SQL och relationsdatabaser. Du har minst två års erfarenhet av multitrådning i C# och minst två år med RabbitMQ eller motsvarande teknik. Du kommunicerar väl på svenska och engelska. Erfarenhet av driftledningssystem inom energi är meriterande. Skicka ditt CV på svenska.\nUppdragets period och omfattning\n\n2027-01-01 – 2027-12-31. Heltid i Göteborg. Upp till 20 procent distansarbete när arbetsuppgifterna tillåter det. Möjlighet till tolv månaders förlängning.\nAnsök senast 2026-12-28.",
+        "url": "https://recruit.agile.nu/apply/jp-8480198c2d7d7123?source=platsbanken",
+        "published": "2026-12-21T10:33:04",
+        "deadline": "2026-12-28T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
+        "id": "31880415",
+        "title": "Systemspecialist för driftledningssystemet DLS på 60 procent",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du utvecklar och förvaltar ett driftledningssystem inom energisektorn. Du analyserar loggar, utreder incidenter och förbättrar integrationer och informationsflöden. Du ger användarstöd och testar att systemet fungerar efter uppdateringar.\nRoller och kompetens\n\nDu har minst tre års praktisk erfarenhet av mikrotjänstbaserade system och minst tre år med SQL och relationsdatabaser. Du är van vid felsökning, rotorsaksanalys, kravhantering och teknisk dokumentation. Du kommunicerar väl på svenska och engelska. Erfarenhet av RabbitMQ, multitrådning i C# och driftledningssystem inom energi är meriterande. Skicka ditt CV på svenska.\nUppdragets period och omfattning\n\n2027-01-01 – 2027-06-30. Deltid, 60 procent i Göteborg. Upp till 20 procent distansarbete när arbetsuppgifterna tillåter det. Möjlighet till sex månaders förlängning.\nAnsök senast 2026-12-28.",
+        "url": "https://recruit.agile.nu/apply/jp-4e91bf65dbd4d321?source=platsbanken",
+        "published": "2026-12-21T10:33:03",
+        "deadline": "2026-12-28T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
+        "id": "31879768",
+        "title": "DevSecOps Engineer inom kundidentitet",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du driver och förvaltar en plattform för kundidentitet. Du integrerar identitetsflöden, automatiserar infrastruktur och leveranser och förbättrar driftsäkerhet, övervakning och incidenthantering.\nRoller och kompetens\n\nErfarenhet av DevOps, CI/CD, Git, Terraform eller motsvarande, säker infrastrukturdrift samt integration av applikationer med identitetssystem. Kunskap om loggning, hemlighetshantering och incidenthantering. Auth0, Okta eller motsvarande plattform och federation är meriterande.\nUppdragets period och omfattning\n\n2027-01-11 – 2027-09-11. Två heltidsuppdrag i Göteborg med möjlighet till visst distansarbete. Beredskap kan ingå.\nAnsök senast 2026-12-23 kl. 12:00.",
+        "url": "https://recruit.agile.nu/apply/jp-369b41963d9d5e26?source=platsbanken",
+        "published": "2026-12-21T09:45:37",
+        "deadline": "2026-12-23T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": false,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
         "id": "31871469",
         "title": "Ingenjör inbyggda system och systemintegration",
         "employer": "Xymbiotec System AB",
@@ -388,21 +433,6 @@
         "source": "JobTech",
         "category": "IT",
         "relevance_score": 90
-    },
-    {
-        "id": "31859277",
-        "title": "Embedded Software Integration Engineer",
-        "employer": "Agile Resources AB",
-        "location": "Göteborg",
-        "description": "Vi söker en senior Embedded Software Integration Engineer som vill leda integration och kvalitetssäkring av mjukvara för inbyggda system.\nVi söker en senior Embedded Software Integration Engineer för ett uppdrag där du får en central roll i att skapa stabila och releasemogna mjukvarulösningar för inbyggda system. Du arbetar nära tekniska team och bidrar både operativt och strategiskt i tidiga utvecklingsfaser.\nOm rollen\nAnsvara för integration av applikationsmjukvara och mjukvaruplattform till kompletta nodlösningar.\nDriva teknisk integration i ett tvärfunktionellt utvecklingsteam.\nSäkerställa kvalitet, verifiering och beredskap inför releaser.\nBidra till tekniska vägval och roadmap-arbete i tidiga utvecklingsfaser.\n\nDet här kommer du göra\nKonfigurera och förvalta mjukvaruplattformen för inbyggda system.\nIntegrera leveranser från flera team och säkerställa en sammanhållen lösning.\nArbeta med byggmiljöer samt kontinuerlig integration och leverans.\nVerifiera mjukvaruplattformen och identifiera förbättringar i integrationsflödet.\nStötta teamet med specialistkunskap och bidra till kompetensutveckling.\n\nVi söker dig som har\nMinst 12 års relevant erfarenhet inom embedded software och systemintegration.\nDjup erfarenhet av att integrera applikationsmjukvara, plattformar och kompletta mjukvarunoder.\nErfarenhet av mjukvarubyggmiljöer samt CI/CD-flöden.\nFörmåga att leda tekniskt arbete och samverka med flera team och intressenter.\nMeriterande: erfarenhet av tekniskt roadmap-arbete och att utveckla arbetssätt inom mjukvaruintegration.\n\nTeknik & Verktyg\nEmbedded software\nMjukvaruplattformar\nSystemintegration\nBuild environment\nCI/CD\n\nPraktisk information\nOrt: Göteborg.\nArbetssätt: inte specificerat.\nSpråk: svenska och engelska i professionell miljö.",
-        "url": "https://recruit.agile.nu/apply/jp-877a67a28afe7541?source=platsbanken",
-        "published": "2026-12-16T12:12:44",
-        "deadline": "2026-12-20T23:59:59",
-        "is_consultant": false,
-        "is_meaningful": false,
-        "source": "JobTech",
-        "category": "IT",
-        "relevance_score": 100
     },
     {
         "id": "31851384",
