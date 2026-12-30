@@ -1,5 +1,80 @@
 [
     {
+        "id": "31908368",
+        "title": "Androidutvecklare för fordon med Kotlin och AOSP",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du utvecklar Androidapplikationer och tjänster för fordon. Du bygger nya funktioner, integrerar dem med fordonsplattformen och följer upp kvalitet och prestanda i produktion.\nRoller och kompetens\n\nDu har relevant högskoleutbildning eller motsvarande och minst tio års erfarenhet av mjukvaruutveckling. Du behärskar Kotlin, Java, Androids designmönster, AOSP, HAL-integration, nätverk och Androidsäkerhet. Du har arbetat med automatiserade tester, Tradefed och fordon eller inbyggda Androidsystem.\nUppdragets period och omfattning\n\n2027-02-01 – 2027-06-30. Heltid i Göteborg.\nAnsök senast 2027-01-10.",
+        "url": "https://recruit.agile.nu/apply/jp-b7570697596ac594?source=platsbanken",
+        "published": "2026-12-29T13:51:04",
+        "deadline": "2027-01-10T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": false,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
+        "id": "31908363",
+        "title": "C++-utvecklare för molnmigrering inom fordonsindustrin",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du förvaltar applikationer som levererar fordonsparametrar och stycklistor till beräkning, produktion och försäljning. Du flyttar befintliga tjänster till Azure Red Hat OpenShift eller ACPS.\nRoller och kompetens\n\nDu har en bakgrund inom maskinteknik och minst fem års praktisk erfarenhet av den aktuella teknikmiljön med C++, Node.js, JavaScript, jQuery, Bootstrap, ACPS, Oracle, Docker, REST och Python. Du arbetar med Git, CI/CD, meddelandeköer och Scrum. Flytande engelska krävs.\nUppdragets period och omfattning\n\n2027-01-26 – 2028-01-30. Heltid i Göteborg med arbete på plats och upp till 25 procent på distans. Urval från 7 januari. Bakgrundskontroll krävs.\nAnsök senast 2027-01-11.",
+        "url": "https://recruit.agile.nu/apply/jp-20508d6797cc21ce?source=platsbanken",
+        "published": "2026-12-29T13:50:39",
+        "deadline": "2027-01-11T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": false,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
+        "id": "31908324",
+        "title": "Funktionsutvecklare för temperaturreglering i elfordon",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du tar fram regleralgoritmer för elfordonens termiska system och implementerar dem i Simulink och TargetLink. Du provar funktionerna i simulering, rigg och fordon.\nRoller och kompetens\n\nDu har relevant ingenjörsexamen och minst fem års erfarenhet av funktionsutveckling, inbyggd mjukvara eller modellbaserad utveckling. Du kan reglerteknik, MATLAB/Simulink eller motsvarande och har arbetat med elektriska drivlinor och termiska system. C-körkort är meriterande.\nUppdragets period och omfattning\n\n2027-02-01 – 2027-12-31. Heltid i Göteborg. Testresor ingår. Bifoga CV på engelska.\nAnsök senast 2026-12-31.",
+        "url": "https://recruit.agile.nu/apply/jp-2c9ac4f6b639a4f2?source=platsbanken",
+        "published": "2026-12-29T13:47:08",
+        "deadline": "2026-12-31T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 90
+    },
+    {
+        "id": "31908322",
+        "title": "Funktionsutvecklare för omborddiagnostik i elfordon",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du utvecklar diagnostik i elektriska drivlinor. I ett mindre team följer du funktionerna från specifikation och kodning till test, felsökning och uppföljning.\nRoller och kompetens\n\nRelevant ingenjörsexamen eller motsvarande och flytande engelska krävs. Du har minst fem års erfarenhet av OBD-utveckling, inbyggd mjukvara och elektriska drivlinor. Körkort för tung lastbil eller buss är meriterande.\nUppdragets period och omfattning\n\n2027-02-01 – 2027-12-31. Heltid i Göteborg. Bifoga CV på engelska.\nAnsök senast 2026-12-31.",
+        "url": "https://recruit.agile.nu/apply/jp-a9d81105e60c8977?source=platsbanken",
+        "published": "2026-12-29T13:47:07",
+        "deadline": "2026-12-31T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 80
+    },
+    {
+        "id": "31908318",
+        "title": "Senior expert på reglerteknik för bränslecellsfordon",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Du tar modellprediktiv reglering från simulering till inbyggd mjukvara i styrenheter. Du leder tekniska leveranser och verifierar funktionerna i fordon med elektriska drivlinor.\nRoller och kompetens\n\nDu har master- eller doktorsexamen inom relevant teknikområde, gedigen erfarenhet av Volvos mjukvarumiljö och praktisk erfarenhet av modellprediktiv reglering i fordon. Du behärskar MATLAB/Simulink, elektrifierade drivlinor och tekniskt ledarskap som produktägare.\nUppdragets period och omfattning\n\n2027-01-04 – 2027-07-31. Heltid i Göteborg. Bifoga CV på engelska.\nAnsök senast 2026-12-30.",
+        "url": "https://recruit.agile.nu/apply/jp-990b294d8067ffcf?source=platsbanken",
+        "published": "2026-12-29T13:47:04",
+        "deadline": "2026-12-30T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 80
+    },
+    {
         "id": "31906823",
         "title": "ServiceNow utvecklare till Statens servicecenter",
         "employer": "Statens Servicecenter",
@@ -375,21 +450,6 @@
         "relevance_score": 80
     },
     {
-        "id": "31896979",
-        "title": "Teknisk Systemspecialist inom Integration",
-        "employer": "Agile Resources AB",
-        "location": "Göteborg",
-        "description": "Vi söker en senior teknisk systemspecialist som vill säkra stabilitet, utveckling och integrationer i verksamhetskritiska system.\nDu blir en viktig del av förvaltningen av verksamhetskritiska system hos en aktör inom energibranschen. Rollen passar dig som trivs med komplex felsökning, tekniska beroenden och att omsätta verksamhetsbehov till hållbara lösningar.\nOm rollen\nArbeta med teknisk förvaltning och vidareutveckling av egenutvecklade verksamhetssystem.\nSäkra stabilitet, tillgänglighet och kvalitet i system som stödjer centrala affärsprocesser.\nTa ett självständigt specialistansvar i en komplex systemmiljö.\nBidra med dokumentation och kunskapsöverföring för en långsiktigt hållbar förvaltning.\n\nDet här kommer du göra\nFörvalta, felsöka och vidareutveckla applikationer och relaterade stödsystem.\nHantera incidenter, genomföra rotorsaksanalyser och driva teknisk problemlösning.\nUtveckla och förvalta integrationer samt informationsflöden mellan verksamhetssystem.\nAnalysera databaslösningar, API:er och konsekvenser av systemförändringar.\nSamverka med verksamhet, IT och externa intressenter kring tekniska lösningar.\n\nVi söker dig som har\nHögskoleutbildning inom IT, datavetenskap, systemvetenskap eller motsvarande relevant bakgrund.\nMinst fem års erfarenhet av teknisk systemförvaltning, systemutveckling och systemintegration i komplexa IT-miljöer, inklusive minst tre år i en självständig specialistroll.\nPraktisk erfarenhet av SQL, Oracle-databaser, API:er och integrationer mellan verksamhetssystem.\nErfarenhet av förvaltning och felsökning av egenutvecklade eller verksamhetsanpassade system med komplexa integrationer.\nGod förmåga att kommunicera på svenska och engelska, muntligt och skriftligt.\nMeriterande: erfarenhet av fakturering, transaktionsflöden eller andra verksamhetskritiska processer inom energibranschen samt att snabbt överta tekniskt förvaltningsansvar.\n\nTeknik & Verktyg\nSQL och Oracle-databaser.\nAPI:er och systemintegrationer.\n.NET-baserad systemutveckling.\nTeleForm eller motsvarande dokument- och formulärhantering.\nSAP BusinessObjects, EAM eller motsvarande plattformar.\n\nPraktisk information\nOrt: Göteborg.\nArbetssätt: huvudsakligen på plats, med möjlighet till visst distansarbete enligt överenskommelse.\nSpråk: svenska och engelska.",
-        "url": "https://recruit.agile.nu/apply/jp-e8e2153869af4d5e?source=platsbanken",
-        "published": "2026-12-23T11:16:08",
-        "deadline": "2027-01-22T23:59:59",
-        "is_consultant": false,
-        "is_meaningful": true,
-        "source": "JobTech",
-        "category": "IT",
-        "relevance_score": 100
-    },
-    {
         "id": "31897038",
         "title": "Senior Simulation & Analysis Engineer",
         "employer": "Agile Resources AB",
@@ -433,21 +493,6 @@
         "source": "JobTech",
         "category": "IT",
         "relevance_score": 100
-    },
-    {
-        "id": "31896996",
-        "title": "SAP Systemspecialist med fokus på SAP BW och integrationer",
-        "employer": "Agile Resources AB",
-        "location": "Göteborg",
-        "description": "Vi söker en senior SAP-specialist som vill säkra och vidareutveckla verksamhetskritiska system och integrationsflöden inom elhandel.\nHär får du en central roll i förvaltningen av SAP-lösningar som stödjer en verksamhet inom elhandel. Du arbetar nära både verksamhet och tekniska samarbetspartner för att skapa stabila system, tillförlitliga dataflöden och långsiktig utveckling.\nOm rollen\nArbeta som systemspecialist i ett team som förvaltar SAP-baserade verksamhetssystem.\nSäkra drift, underhåll och vidareutveckling i en komplex och verksamhetskritisk systemmiljö.\nVara en teknisk brygga mellan verksamhet, IT och externa tekniska parter.\n\nDet här kommer du göra\nGe användarstöd och hantera specialistinsatser i SAP-miljön.\nFörvalta, felsöka och vidareutveckla SAP BW samt relaterade dataflöden.\nUtveckla och underhålla integrationer och informationsflöden mellan SAP och andra system.\nHantera incidenter, genomföra rotorsaksanalyser och åtgärda tekniska problem självständigt.\nDelta i möten och bedöma tekniska konsekvenser tillsammans med verksamhet och samarbetspartner.\n\nVi söker dig som har\nMinst fem års erfarenhet av teknisk systemförvaltning, systemutveckling och systemintegration i komplexa IT-miljöer, inklusive minst tre år i en självständig specialistroll.\nMinst fem års praktisk erfarenhet av tekniskt arbete i SAP-miljöer inom minst två områden: SAP BW, SAP Basis och teknisk drift, SAP-integrationer eller teknisk systemförvaltning och felsökning.\nMinst tre års praktisk erfarenhet av SAP BW, exempelvis teknisk förvaltning, felsökning, utveckling eller hantering av dataflöden.\nErfarenhet av verksamhetskritiska SAP-miljöer med integrationer till andra verksamhetssystem samt förmåga att analysera och lösa tekniska problem.\nGod kommunikativ förmåga på svenska och engelska. Meriterande: erfarenhet från energibranschen, särskilt elhandel, samt verksamhetsanpassade SAP-implementationer med komplexa beroenden.\n\nTeknik & Verktyg\nSAP\nSAP BW\nSAP Basis och teknisk drift\nSAP-integrationer och informationsflöden\nIncidenthantering och rotorsaksanalys\n\nPraktisk information\nOrt: Göteborg.\nArbetssätt: huvudsakligen på plats, med möjlighet till visst distansarbete enligt överenskommelse.\nSpråk: svenska och engelska.",
-        "url": "https://recruit.agile.nu/apply/jp-4d611d595cd6e7c8?source=platsbanken",
-        "published": "2026-12-23T11:14:21",
-        "deadline": "2027-01-22T23:59:59",
-        "is_consultant": false,
-        "is_meaningful": true,
-        "source": "JobTech",
-        "category": "IT",
-        "relevance_score": 90
     },
     {
         "id": "31872750",
@@ -705,6 +750,21 @@
         "relevance_score": 100
     },
     {
+        "id": "31909732",
+        "title": "Senior AI Engineer",
+        "employer": "Agile Resources AB",
+        "location": "Göteborg",
+        "description": "Som Senior AI Engineer utvecklar du och validerar AI-prototyper som hjälper en internationell fordonsaktör att fatta välgrundade teknikbeslut.\nVill du omsätta AI-idéer till konkreta prototyper och tydliga beslutsunderlag? I rollen får du utforska AI-lösningar för fordonsnära och digitala utmaningar tillsammans med specialister inom flera teknikområden.\nOm rollen\nDu blir en del av ett AI-team som arbetar med tidig utforskning, prototyper och genomförbarhetsbedömningar.\nFokus ligger på att snabbt testa kritiska antaganden och skapa underlag för beslut om nästa steg.\nArbetet omfattar både fordonsrelaterade och digitala användningsområden.\nValiderade koncept lämnas vidare till relevanta team för fortsatt produktutveckling och drift.\n\nDet här kommer du göra\nIdentifiera AI-möjligheter tillsammans med domänexperter och omvandla idéer till testbara problem.\nDefiniera utvärderingsmetoder, baslinjer, KPI:er samt tydliga kriterier för att gå vidare, justera eller avsluta ett koncept.\nUtveckla snabba prototyper med fordonsdata, simulering eller andra relevanta datakällor.\nValidera proof of concepts i exempelvis offline-miljöer, simulering, testrigg eller fordons-ECU.\nKommunicera resultat, risker, begränsningar och rekommendationer samt stötta juniora ingenjörer.\n\nVi söker dig som har\nRelevant högskoleutbildning inom AI/ML, datavetenskap, robotik, elektroteknik, tillämpad matematik, fysik eller närliggande område.\nFlera års praktisk erfarenhet av AI/ML i fordonsområdet eller annan tekniskt komplex ingenjörsmiljö.\nMycket goda kunskaper i Python och erfarenhet av PyTorch eller TensorFlow.\nErfarenhet av att utforma experiment, testdata eller scenarier samt benchmark för AI-lösningar.\nErfarenhet av prototypvalidering i resursbegränsade målmiljöer med hänsyn till exempelvis latens, beräkningskapacitet och gränssnitt.\nMeriterande: erfarenhet av fordonsdata, reglerteknik, simulering, tidsserieanalys, optimering, LLM, RAG, datorseende eller multimodala modeller.\n\nTeknik & Verktyg\nPython, PyTorch, TensorFlow och scikit-learn.\nPandas och NumPy för dataanalys och prototyputveckling.\nGit och Docker.\nExperimentuppföljning samt versionshantering av data och modeller inom MLOps.\nMolnplattformar och hanterade tjänster, exempelvis AWS, Azure eller Databricks, kan användas beroende på användningsfall.\n\nPraktisk information\nOrt: Göteborg.\nArbetssätt: Ej specificerat.\nSpråk: Ej specificerat.",
+        "url": "https://recruit.agile.nu/apply/jp-59480462b5bb3634?source=platsbanken",
+        "published": "2026-12-29T18:07:40",
+        "deadline": "2027-01-28T23:59:59",
+        "is_consultant": false,
+        "is_meaningful": true,
+        "source": "JobTech",
+        "category": "IT",
+        "relevance_score": 100
+    },
+    {
         "id": "31896971",
         "title": "Senior AI Engineer – Prototyping & Feasibility",
         "employer": "Agile Resources AB",
@@ -793,21 +853,6 @@
         "source": "JobTech",
         "category": "IT",
         "relevance_score": 100
-    },
-    {
-        "id": "31769060",
-        "title": "Junior jurist inom EU-reglering, AI och dataskydd, Lawgent",
-        "employer": "Nordic Investin Group Aktiebolag",
-        "location": "Umeå",
-        "description": "Om Lawgent\nLawgent är en juristbyrå med fokus på EU-reglering, AI och dataskydd. Vi hjälper bolag att förstå och följa regelverk som EU:s AI-förordning och GDPR, och vi arbetar med kommersiella avtal. Nu bygger vi upp ett team av jurister på de orter där juristprogrammet finns.\nRollen\nSom junior jurist kommer du snabbt in i riktiga klientuppdrag. Du utreder rättsfrågor, skriver PM och avtal och tar fram råd som klienten kan använda i praktiken. Du lär dig förstå klientens verksamhet och arbetar nära mer erfarna kollegor som ger löpande feedback på ditt arbete.\nDu bygger också din egen klientportfölj. Du tar kontakt med bolag, presenterar Lawgent och driver uppdragen från första kontakt till färdig leverans.\nDu arbetar flexibelt från din ort.\nHur vi arbetar\nSeniora och juniora jurister arbetar tillsammans. Juristerna bollar frågor med varandra varje dag, och det bästa argumentet väger tyngst oavsett hur länge man har arbetat. Den som hjälper en kollega tar inte betalt för det. Vi tror på öppenhet, ömsesidig respekt och att alla ska få chansen att visa vad de kan.\nDin profil\nDu har en juristexamen eller är i slutet av juristprogrammet.\n\n\nDu har intresse för dataskydd, AI, teknik eller affärsjuridik.\n\n\nDu har fallenhet för juridiskt utredningsarbete och skriver klart och strukturerat.\n\n\nDu talar och skriver svenska flytande och har mycket goda kunskaper i engelska.\n\n\nDu är driven, levererar även under tidspress och tar egna initiativ.\n\nMeriterande\nEn uppsats eller kurser inom dataskydd, IT-rätt, EU-rätt eller avtalsrätt.\n\n\nErfarenhet från juristbyrå, advokatbyrå, domstol eller myndighet, till exempel som notarie eller sommarnotarie.\n\n\nUtlandsstudier eller fler språk.\n\nAnsökan\nAnsök med CV, personligt brev, betygskopior från juristprogrammet och en kort video (1–2 minuter) där du presenterar dig själv. Vi gör löpande urval, så skicka gärna in din ansökan redan nu.",
-        "url": "https://jobs.nordicinvestin.se/jobs/8785010-junior-jurist-inom-eu-reglering-ai-och-dataskydd-lawgent/applications/new?promotion=2309647-arbetsformedlingen",
-        "published": "2026-11-23T21:52:09",
-        "deadline": "2027-05-22T23:59:59",
-        "is_consultant": false,
-        "is_meaningful": true,
-        "source": "JobTech",
-        "category": "IT",
-        "relevance_score": 90
     },
     {
         "id": "31757528",
